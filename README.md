@@ -118,7 +118,7 @@
 
 ### ✦ CIVICLENS-AI
 
-## Civic reporting, powered by AI.
+## Civic reporting, powered by AI
 
 <img src="https://img.shields.io/badge/REACT-07111A?style=flat-square&logo=react&logoColor=22D3EE"/>
 <img src="https://img.shields.io/badge/NODE.JS-07111A?style=flat-square&logo=node.js&logoColor=10B981"/>
