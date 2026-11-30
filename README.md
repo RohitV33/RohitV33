@@ -302,7 +302,7 @@ Understand it. Fix it. Ship it.
 
 <br/>
 
-<p><sub>Code. Commit. Build. Repeat.</sub></p>
+<p><sub>Code. Commit. Build. Repeat</sub></p>
 
 <table>
 <tr>
