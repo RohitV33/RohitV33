@@ -57,7 +57,7 @@
 - 🔐 Interested in Web Security and vulnerability testing.
 - 🧠 Practicing Data Structures & Algorithms using Java.
 - 🌱 Continuously learning, experimenting and building.
-- 🎯 Focused on writing clean, scalable and maintainable code.
+- 🎯 Focused on writing clean, scalable and maintainable code
 
 <br/>
 
